@@ -1,0 +1,352 @@
+[
+  {
+    "name": "Snake Plant",
+    "price": 499,
+    "categories": ["Indoor", "Air Purifying"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Monstera Deliciosa",
+    "price": 899,
+    "categories": ["Indoor", "Home Decor"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Fiddle Leaf Fig",
+    "price": 1299,
+    "categories": ["Indoor", "Home Decor"],
+    "inStock": false,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "ZZ Plant",
+    "price": 699,
+    "categories": ["Indoor", "Low Light"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Pothos",
+    "price": 299,
+    "categories": ["Indoor", "Trailing"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Succulent Mix",
+    "price": 399,
+    "categories": ["Succulent", "Outdoor"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Areca Palm",
+    "price": 799,
+    "categories": ["Indoor", "Air Purifying"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Rubber Plant",
+    "price": 599,
+    "categories": ["Indoor", "Home Decor"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Spider Plant",
+    "price": 249,
+    "categories": ["Indoor", "Air Purifying"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Peace Lily",
+    "price": 459,
+    "categories": ["Indoor", "Flowering"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Boston Fern",
+    "price": 349,
+    "categories": ["Indoor", "Fern"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Calathea",
+    "price": 649,
+    "categories": ["Indoor", "Pet-Friendly"],
+    "inStock": false,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Anthurium",
+    "price": 749,
+    "categories": ["Indoor", "Flowering"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Bird of Paradise",
+    "price": 1499,
+    "categories": ["Indoor", "Large"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Chinese Money Plant",
+    "price": 549,
+    "categories": ["Indoor", "Home Decor"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Aglaonema",
+    "price": 499,
+    "categories": ["Indoor", "Low Light"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Dracaena",
+    "price": 899,
+    "categories": ["Indoor", "Air Purifying"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Jade Plant",
+    "price": 399,
+    "categories": ["Succulent", "Indoor"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Aloe Vera",
+    "price": 299,
+    "categories": ["Succulent", "Medicinal"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Lavender",
+    "price": 199,
+    "categories": ["Outdoor", "Herb"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Rosemary",
+    "price": 199,
+    "categories": ["Outdoor", "Herb"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Basil",
+    "price": 149,
+    "categories": ["Outdoor", "Herb"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Mint",
+    "price": 149,
+    "categories": ["Outdoor", "Herb"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Orchid",
+    "price": 1299,
+    "categories": ["Indoor", "Flowering"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Bonsai Tree",
+    "price": 1999,
+    "categories": ["Indoor", "Bonsai"],
+    "inStock": false,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Croton",
+    "price": 699,
+    "categories": ["Indoor", "Colorful"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Marigold",
+    "price": 99,
+    "categories": ["Outdoor", "Flowering"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Petunia",
+    "price": 129,
+    "categories": ["Outdoor", "Flowering"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Geranium",
+    "price": 179,
+    "categories": ["Outdoor", "Flowering"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Begonia",
+    "price": 249,
+    "categories": ["Indoor", "Flowering"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Coleus",
+    "price": 199,
+    "categories": ["Outdoor", "Colorful"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Impatiens",
+    "price": 159,
+    "categories": ["Outdoor", "Flowering"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Zinnia",
+    "price": 119,
+    "categories": ["Outdoor", "Flowering"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Sunflower",
+    "price": 299,
+    "categories": ["Outdoor", "Flowering"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Daisy",
+    "price": 139,
+    "categories": ["Outdoor", "Flowering"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Tulip",
+    "price": 199,
+    "categories": ["Outdoor", "Bulb"],
+    "inStock": false,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Daffodil",
+    "price": 189,
+    "categories": ["Outdoor", "Bulb"],
+    "inStock": false,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Hyacinth",
+    "price": 219,
+    "categories": ["Outdoor", "Bulb"],
+    "inStock": false,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Cactus",
+    "price": 349,
+    "categories": ["Succulent", "Indoor"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Fittonia",
+    "price": 299,
+    "categories": ["Indoor", "Colorful"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Hoya",
+    "price": 499,
+    "categories": ["Indoor", "Trailing"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Peperomia",
+    "price": 399,
+    "categories": ["Indoor", "Pet-Friendly"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "String of Pearls",
+    "price": 449,
+    "categories": ["Succulent", "Trailing"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "String of Hearts",
+    "price": 449,
+    "categories": ["Succulent", "Trailing"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Air Plant",
+    "price": 399,
+    "categories": ["Indoor", "Air Plant"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Venus Flytrap",
+    "price": 599,
+    "categories": ["Carnivorous", "Indoor"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Pitcher Plant",
+    "price": 799,
+    "categories": ["Carnivorous", "Outdoor"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Lucky Bamboo",
+    "price": 399,
+    "categories": ["Indoor", "Home Decor"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Money Tree",
+    "price": 899,
+    "categories": ["Indoor", "Home Decor"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "name": "Schefflera",
+    "price": 699,
+    "categories": ["Indoor", "Air Purifying"],
+    "inStock": true,
+    "imageUrl": "https://via.placeholder.com/150"
+  }
+]
